@@ -11,7 +11,8 @@ A personal repository for documenting my programming journey, learning progress,
 
 ## Current Skills
 
-- Python Fundamentals (Basic)
+- Python Fundamentals (Basic) resource FreeCodeCamp.org (Nov 20 - Dec 3 2026)
+- HTML Fundamentals (Basic) resource The Odin Project.com ( Dec 6 2026)
 
 ## Learning Progress
 
